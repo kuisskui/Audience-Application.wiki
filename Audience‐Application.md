@@ -1,15 +1,1 @@
-### Welcome to the Audience-Application wiki!
-
-This wiki page provides the Software Requirements Document.
-
-The Software Requirements Document (SRD) outlines what the software is expected to do. It specifies the functionalities, features, and constraints that the software must adhere to.
-
-## Index
-* Audience-Application
-* Demo web page
-* Domain Model
-* Stakeholders
-* User Story
-* Feature
-* Optional Feature
-* Use Case
+This project is to build a web application which is an audience application for olympic games. This application is an Audience Application which is for inspecting and following olympic matches. It contains many features to help users customize for their experience.

@@ -3,8 +3,8 @@ Welcome to the **Audience-Application** wiki!
 This wiki provides **Documents** of the software.
 
 ## Index
-* Software Requirements
-* API Documentation
+* [[Software Requirements]]
+* [[API Documentation]]
 
 ## Definition
 >There are several types of documents associated with software development, each serving a different purpose. 

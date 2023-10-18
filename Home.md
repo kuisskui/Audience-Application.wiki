@@ -1,6 +1,6 @@
 Welcome to the **Audience-Application** wiki!
 
-This wiki page provides **Documents** of the software.
+This wiki provides **Documents** of the software.
 
 ## Index
 * Software Requirements

@@ -22,12 +22,12 @@ sportID: [ 1, 2, 3 ]
 ### Type
 audiences list
 
-	The object of the audience listed in different audiences.
+- The object of the audience listed in different audiences.
 
 countryID string
 
-		ISO 3166-1 - Alpha-2 code
+- ISO 3166-1 - Alpha-2 code
 
 sportID list
 
-	The integer id list in different sports.
+- The integer id list in different sports.

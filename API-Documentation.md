@@ -2,10 +2,10 @@
 This api uses Rest API, and JSON format as data.
 HTTP GET method is available on resources.
 No authentication is required to access this API
-### Routes
+## Routes
 ### Method 
-```
 GET: audiences/
+```
 {
 audiences:[
 {
@@ -19,8 +19,7 @@ sportID: [ 1, 2, 3 ]
    	]
 }
 ```
-Type
-
+### Type
 audiences list
 
 	The object of the audience listed in different audiences.

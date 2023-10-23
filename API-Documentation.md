@@ -7,27 +7,28 @@ No authentication is required to access this API
 GET: audiences/
 ```
 {
-audiences:[
-{
-countryID: TH,
-sportID: [ 1, 2, 3 ]
-},
-   		{
-countryID: US,
-sportID: [ 1, 2, 3 ]
-},
-   	]
+id: 1
+country: TH,
+sport_ids: [ 1, 2, 3 ],
+gender: "M",
+age: 18
 }
 ```
 ### Type
-audiences list
+> An audience object
 
-- The object of the audience listed in different audiences.
-
-countryID string
+country _string_
 
 - ISO 3166-1 - Alpha-2 code
 
-sportID list
+sport_ids _list_
 
 - The integer id list in different sports.
+
+gender _string_
+
+- 'M' as male and 'F' as female
+
+age _integer_
+
+- A number of age

@@ -14,8 +14,13 @@ gender: "M",
 age: 18
 }
 ```
+
 ### Type
 > An audience object
+
+id 
+
+- A pk of model
 
 country _string_
 

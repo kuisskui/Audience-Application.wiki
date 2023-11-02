@@ -41,7 +41,37 @@ age _integer_
 GET -> POC: PATH
 ```
 {
-
+    "schedule_list": [
+        {
+            "datetime": "2021-10-1T00:00:00",
+            "sport": [
+                {
+                    "_id": None,
+                    "revision_id": None,
+                    "sport_id": 2,
+                    "sport_name": "Badminton",
+                    "sport_type": [
+                        {
+                            "_id": None,
+                            "revision_id": None,
+                            "type_id": 1,
+                            "type_name": "Singles",
+                            "status": "RECORDED"
+                        },
+                        {
+                            "_id": None,
+                            "revision_id": None,
+                            "type_id": 2,
+                            "type_name": "Doubles",
+                            "status": "RECORDED"
+                        }
+                    ],
+                    "is_ceremonies": False,
+                    "sport_status": "RECORDED"
+                }
+            ]
+        },
+        ]
 }
 ```
 

@@ -90,7 +90,7 @@ GET -> POC: PATH
     - _CEREMONIES_ An event which occurs on the same day as an opening day or a closing day
     - _COMPETITIVE_ A sport competition for qualification
     - _TROPHY_ A sport competition to determine the medal
-    - _RECORDED_ A sport competition to determine the medal that is confirmed to record a final result by an IOC Group
+    - _RECORDED_ A sport competition to determine the medal that is confirmed to record a final result by a POC Group
     
     
     

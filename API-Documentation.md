@@ -48,7 +48,7 @@ GET -> POC: PATH
                 {
                     "_id": None,
                     "revision_id": None,
-                    "sport_id": 2,
+                    "sport_id": 1,
                     "sport_name": "Badminton",
                     "sport_type": [
                         {

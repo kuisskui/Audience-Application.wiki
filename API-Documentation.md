@@ -4,7 +4,7 @@ HTTP GET method is available on resources.
 No authentication is required to access this API
 ## Routes
 ### Method 
-POST: audience/
+POST: audience/update_audient_info
 ```
 {
     id: 1

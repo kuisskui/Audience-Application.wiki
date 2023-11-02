@@ -17,7 +17,7 @@ POST -> IOC: audience/update_audient_info
 ### Type
 > An audience object
 
-### Keys Definition
+### Keys' Definition
 
 id 
 
@@ -80,7 +80,7 @@ GET -> POC: PATH
 ### Type
 > A sport program object
 
-### Keys Definition
+### Keys' Definition
 
 - **datetime** A display of date and time.
 - **sport** A list of the sport competitions' collection which belongs to each date

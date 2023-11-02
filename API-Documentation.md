@@ -7,11 +7,11 @@ No authentication is required to access this API
 GET: audience/
 ```
 {
-id: 1
-country: TH,
-sport_ids: [ 1, 2, 3 ],
-gender: "M",
-age: 18
+    id: 1
+    country: TH,
+    sport_ids: [ 1, 2, 3 ],
+    gender: "M",
+    age: 18
 }
 ```
 

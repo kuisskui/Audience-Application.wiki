@@ -48,20 +48,20 @@ GET -> POC: PATH
             "datetime": "2021-10-1T00:00:00",
             "sport": [
                 {
-                    "_id": None,
-                    "revision_id": None,
+                    "_id": null,
+                    "revision_id": null,
                     "sport_id": 1,
                     "sport_name": "Badminton",
                     "sport_type": [
                         {
-                            "_id": None,
+                            "_id": null,
                             "revision_id": null,
                             "type_id": 1,
                             "type_name": "Singles",
                             "status": "RECORDED"
                         },
                         {
-                            "_id": None,
+                            "_id": null,
                             "revision_id": null,
                             "type_id": 2,
                             "type_name": "Doubles",

@@ -55,20 +55,20 @@ GET -> POC: PATH
                     "sport_type": [
                         {
                             "_id": None,
-                            "revision_id": None,
+                            "revision_id": null,
                             "type_id": 1,
                             "type_name": "Singles",
                             "status": "RECORDED"
                         },
                         {
                             "_id": None,
-                            "revision_id": None,
+                            "revision_id": null,
                             "type_id": 2,
                             "type_name": "Doubles",
                             "status": "RECORDED"
                         }
                     ],
-                    "is_ceremonies": False,
+                    "is_ceremonies": false,
                     "sport_status": "RECORDED"
                 }
             ]

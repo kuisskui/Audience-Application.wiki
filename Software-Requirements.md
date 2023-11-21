@@ -14,11 +14,11 @@ Audience
 # User Story
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
-||**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking. |||
-||As an audience I want a recent match homepage feed containing a time table so that I can inspect the overall.|||
-||As an audience I want to subscribe to my favorite sports so that I can follow the sports.|||
-||As an audience I want to subscribe to my favorite country so that I can follow the country.|||
-|||||
+||**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking. ||1||
+||As an audience I want a recent match homepage feed containing a time table so that I can inspect the overall.||2||
+||As an audience I want to subscribe to my favorite sports so that I can follow the sports.||3||
+||As an audience I want to subscribe to my favorite country so that I can follow the country.||4||
+||||5||
 
 
 

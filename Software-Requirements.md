@@ -22,7 +22,7 @@ Audience
 
 # Feature
 | Number | Feature | Detail | 
-| ------ | ------- | ------ | 
+| :----: | ------- | :----: | 
 |**1**|**Enrollment**|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|
 |**2**|**Courses**|This feature is to let academies create and sell their courses.|
 |**3**|**Syllabus**|This feature is to let academies create the path of learning for students who are interested.|

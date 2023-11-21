@@ -14,7 +14,7 @@ Audience
 # User Story
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
-|Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent   scoreboard table that shows total medals.|||
+|Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent   scoreboard table that shows total medals.|1|4|
 
 
 |Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking.

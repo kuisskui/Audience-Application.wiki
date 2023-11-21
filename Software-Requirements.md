@@ -18,7 +18,7 @@ Audience
 ||**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game. ||2||
 ||**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web||3||
 ||**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.||4||
-||||5||
+||**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport||5||
 
 
 

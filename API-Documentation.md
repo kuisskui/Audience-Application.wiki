@@ -3,7 +3,7 @@ This api uses Rest API, and JSON format as data.
 HTTP method is available on resources.
 ## Routes
 ### Method 
-POST -> IOC: audience/update_audient_info
+POST -> IOC: /audience/update_audient_info
 ```
 {
     "audience": [{
@@ -42,7 +42,7 @@ age _integer_
 - A number of age
 
 ### Method 
-GET -> POC: PATH
+GET -> POC: /api/schedule/all
 ```
 {
     "schedule_list": [
@@ -94,6 +94,49 @@ GET -> POC: PATH
     - _TROPHY_ A sport competition to determine the medal
     - _RECORDED_ A sport competition to determine the medal that is confirmed to record a final result by a POC Group
     
-    
-    
+### Method 
+POST -> IOC: /api/schedule/sport
+```
+{
+    "sport_list": [
+        {
+            "sport_id": 0,
+            "sport_name": "Ceremonies",
+            "sport_icon": [svg path]
+        },
+        {
+            "sport_id": 1,
+            "sport_name": "Football"
+            "sport_icon": [svg path]
+        },
+        {
+            "sport_id": 2,
+            "sport_name": "Archery"
+            "sport_icon": [svg path]
+        },
+        {
+            "sport_id": 3,
+            "sport_name": "Artistic Gymnastics"
+            "sport_icon": [svg path]
+        },
+        ...
+        ]
+}
+```
 
+### Type
+> An list of sport object
+
+### Keys' Definition
+
+sport_id _string_
+
+- A id of sport id.
+
+sport_name _string_
+
+- A name of the sport.
+
+sport_icon _list_
+
+- An image of the sport.

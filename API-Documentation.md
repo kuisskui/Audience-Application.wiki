@@ -80,15 +80,28 @@ GET -> POC: /api/schedule/all
 ```
 
 ### Type
-> A sport program object
+> A day object
 
 ### Keys' Definition
 
-- **datetime** A display of date and time.
-- **sport** A list of the sport competitions' collection which belongs to each date
-- **sport_id** A distinctive identification number of each sports
-- **sport_type** A list of the specified sport kinds' collection
-- **status** A keyword to inform the current standing of each sport kinds. There are 4 determined status shown below.
+datetime _string_
+
+- A string of datetime.
+
+sport _list_
+
+- A list of the sport competitions' collection which belongs to each date
+sport_id _string_ 
+
+- A distinctive identification number of each sports
+
+sport_type _string_ 
+
+- A list of the specified sport kinds' collection
+
+status _string_ 
+
+- A keyword to inform the current standing of each sport kinds. There are 4 determined status shown below.
     - _CEREMONIES_ An event which occurs on the same day as an opening day or a closing day
     - _COMPETITIVE_ A sport competition for qualification
     - _TROPHY_ A sport competition to determine the medal

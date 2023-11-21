@@ -21,8 +21,8 @@ Audience
 |**Favorite (Subscribed) Sports**|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport.|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries.|5|5|
 
 # Feature
-| Number  | Feature | Detail | 
-| :---: | ------------- | ---- | 
+| Number | Feature | Detail | 
+| ------ | ------- | ------ | 
 |**1**|**Enrollment**|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|
 |**2**|**Courses**|This feature is to let academies create and sell their courses.|
 |**3**|**Syllabus**|This feature is to let academies create the path of learning for students who are interested.|

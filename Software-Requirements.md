@@ -12,6 +12,9 @@ Picture Here
 Audience
 
 # User Story
+| Title  | User Stories | Acceptance Criteria | Priority | Estimate |
+| :---: | ------------- | ---- | :---: | :---: |
+|||||
 As an audience I want a login system so that I can save my favorites 
 As an audience I want a recent match homepage feed containing a time table so that I can inspect the overall.
 As an audience I want to subscribe to my favorite sports so that I can follow the sports.

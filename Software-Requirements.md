@@ -23,22 +23,13 @@ Audience
 # Feature
 | Number  | Feature | Detail | 
 | :---: | ------------- | ---- | 
-
-
-
-|**1**|Enrollment|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|
-
-|**2**|Courses|This feature is to let academies create and sell their courses.|
-
-|**3**|Syllabus|This feature is to let academies create the path of learning for students who are interested.|
-
-|**4**|Streaming|This feature is the way of online teaching and learning between students and teachers.|
-
-|5|Note|This feature is for people who want to take notes. This feature can be used while Streaming is on.|
-
-|6|Blog|This feature is for people who want to share or post their thoughts on social media. This feature also lets people comment in blogs.|
-
-|7|Chat|This feature is for people who want to talk to each other. They can send messages to anyone who they want to talk with.|
+|**1**|**Enrollment**|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|
+|**2**|**Courses**|This feature is to let academies create and sell their courses.|
+|**3**|**Syllabus**|This feature is to let academies create the path of learning for students who are interested.|
+|**4**|**Streaming**|This feature is the way of online teaching and learning between students and teachers.|
+|**5**|**Note**|This feature is for people who want to take notes. This feature can be used while Streaming is on.|
+|**6**|**Blog**|This feature is for people who want to share or post their thoughts on social media. This feature also lets people comment in blogs.|
+|**7**|**Chat**|This feature is for people who want to talk to each other. They can send messages to anyone who they want to talk with.|
 
 # Use Case
 

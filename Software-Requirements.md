@@ -16,7 +16,7 @@ Audience
 | :---: | ------------- | ---- | :---: | :---: |
 
 |Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking.
-|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent   scoreboard table that shows total medals.
+**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent   scoreboard table that shows total medals.
 |1|4|
 
 |Sport Detail|**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game.|

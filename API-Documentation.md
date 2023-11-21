@@ -6,20 +6,22 @@ HTTP method is available on resources.
 POST -> IOC: audience/update_audient_info
 ```
 {
-    id: 1
-    country: TH,
-    sport_ids: [ 1, 2, 3 ],
-    gender: "M",
-    age: 18
+    "audience": [{
+        id: '1'
+        country: TH,
+        sport_ids: [ 1, 2, 3 ],
+        gender: "M",
+        age: 18
+    }]
 }
 ```
 
 ### Type
-> An audience object
+> An list of audience object
 
 ### Keys' Definition
 
-id 
+id _string_
 
 - A pk of model
 

@@ -20,9 +20,6 @@ Audience
 |**Sign In System**|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.|**Given** a audience signed up <br> **When** the audience put in their username and password <br> **Then** the audience able to access pages in the website.|4|4|
 |**Favorite (Subscribed) Sports**|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport.|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries.|5|5|
 
-
-
-
 # Feature
 
 **Feature 1: Enrollment**
@@ -46,9 +43,7 @@ This feature is for people who want to share or post their thoughts on social me
 **Feature 7: Chat**
 This feature is for people who want to talk to each other. They can send messages to anyone who they want to talk with.
 
-Optional Feature
-
-Use Case
+# Use Case
 
 UC1: Enrollment
 Actor: Student

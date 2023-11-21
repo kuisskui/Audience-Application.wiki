@@ -14,11 +14,11 @@ Audience
 # User Story
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
-||**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking. ||1||
-||**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game. ||2||
-||**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web||3||
-||**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.||4||
-||**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport||5||
+|Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking. ||1||
+|Sport detail|**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game. ||2||
+|Sign Up System|**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web||3||
+|Sign In System|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.||4||
+|Favorite (Subscribed) sports|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport||5||
 
 
 

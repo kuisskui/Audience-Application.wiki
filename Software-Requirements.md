@@ -15,8 +15,8 @@ Audience
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
 ||**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking. ||1||
-||**As** an audience, <br> **I want** to see the detail of each sport  <br> **so that** I can follow the game. ||2||
-||As an audience I want to subscribe to my favorite sports so that I can follow the sports.||3||
+||**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game. ||2||
+||**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web||3||
 ||As an audience I want to subscribe to my favorite country so that I can follow the country.||4||
 ||||5||
 

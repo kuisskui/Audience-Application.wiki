@@ -3,10 +3,10 @@
 This project is to build a web application which is an audience application for olympic games. This application is an Audience Application which is for inspecting and following olympic matches. It contains many features to help users customize for their experience.
 
 # Home Page Demo
-#picture
+Picture Here
 
 # Domain Model
-#picture
+Picture Here
 
 # Stakeholders
 Audience

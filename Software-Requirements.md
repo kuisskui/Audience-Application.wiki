@@ -11,7 +11,7 @@ Picture Here
 # Stakeholders
 Audience
 
-# User Story
+# User Stories
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
 |**Recent Scoreboard Table**|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking.|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent scoreboard table that shows total medals.|1|4|
@@ -20,7 +20,7 @@ Audience
 |**Sign In System**|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.|**Given** a audience signed up <br> **When** the audience put in their username and password <br> **Then** the audience able to access pages in the website.|4|4|
 |**Favorite (Subscribed) Sports**|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport.|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries.|5|5|
 
-# Feature
+# Features
 | Number | Features | Detail | 
 | :----: | :------: | ------ | 
 |**1**|**Enrollment**|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|

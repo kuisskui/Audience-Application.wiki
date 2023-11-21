@@ -14,11 +14,11 @@ Audience
 # User Story
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
-|Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent scoreboard table that shows total medals|1|4|
-|Sport Detail|**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game.|**Given** that a registered audience is logged in <br> **When** I select the specific sport <br> **Then** I expect to see matches and standing|2|6|
-|Sign Up System|**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web.|**Given** user first time using the website <br> **When** they Enters thier informations , name , password , address etc <br> **Then** the user account with their username and password for signing in is added to the website|3|4|
-|Sign In System|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.|**Given** a audience signed up <br> **When** the audience put in their username and password <br> **Then** the audience able to access pages in the website|4|4|
-|Favorite (Subscribed) Sports|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries|5|5|
+|Recent Scoreboard Table|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent scoreboard table that shows total medals.|1|4|
+|Sport Detail|**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game.|**Given** that a registered audience is logged in <br> **When** I select the specific sport <br> **Then** I expect to see matches and standing.|2|6|
+|Sign Up System|**As** an audience, <br> **I want** to create an account <br> **so that** I can use all features of the web.|**Given** user first time using the website <br> **When** they Enters thier informations , name , password , address etc <br> **Then** the user account with their username and password for signing in is added to the website.|3|4|
+|Sign In System|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.|**Given** a audience signed up <br> **When** the audience put in their username and password <br> **Then** the audience able to access pages in the website.|4|4|
+|Favorite (Subscribed) Sports|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries.|5|5|
 
 
 

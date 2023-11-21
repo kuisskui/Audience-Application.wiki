@@ -1,43 +1,43 @@
-Audience Application #application name
+# Audience Application 
 
 This project is to build a web application which is an audience application for olympic games. This application is an Audience Application which is for inspecting and following olympic matches. It contains many features to help users customize for their experience.
 
-Demo web page
+# Demo web page
 #picture
 
-Domain Model
+# Domain Model
 #picture
 
-Stakeholders
+# Stakeholders
 Audience
 
-User Story
+# User Story
 As an audience I want a login system so that I can save my favorites 
 As an audience I want a recent match homepage feed containing a time table so that I can inspect the overall.
 As an audience I want to subscribe to my favorite sports so that I can follow the sports.
 As an audience I want to subscribe to my favorite country so that I can follow the country.
 
-Feature
+# Feature
 
-Feature 1: Enrollment
+**Feature 1: Enrollment**
 This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.
 
-Feature 2: Courses
+**Feature 2: Courses**
 This feature is to let academies create and sell their courses.
 
-Feature 3: Syllabus
+**Feature 3: Syllabus**
 This feature is to let academies create the path of learning for students who are interested.
 
-Feature 4: Streaming
+**Feature 4: Streaming**
 This feature is the way of online teaching and learning between students and teachers.
 
-Feature 5: Note
+**Feature 5: Note**
 This feature is for people who want to take notes. This feature can be used while Streaming is on.
 
-Feature 6: Blog
+**Feature 6: Blog**
 This feature is for people who want to share or post their thoughts on social media. This feature also lets people comment in blogs.
 
-Feature 7: Chat
+**Feature 7: Chat**
 This feature is for people who want to talk to each other. They can send messages to anyone who they want to talk with.
 
 Optional Feature

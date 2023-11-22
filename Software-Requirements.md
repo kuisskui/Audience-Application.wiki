@@ -36,12 +36,7 @@ Audience
 **UC1:** Enrollment <br>
 **Actor:** Student <br>
 **Basic Flow:**
-> Student: Choose for enrollment. <br> <br/> System:  Show all available courses. <br> <br/>
-Student: Select a course that you are interested in. <br> <br/> System:  Show detail of the course. <br> <br/>
-Student: Do the payment. <br> <br/> System:  Show the available way to pay for the course. <br> <br/>
-Student: Select a payment method. <br> <br/> System:  Make a payment transaction. <br> <br/>
-Student: Fill in some information for the payment and confirm the process. <br> <br/> System: authenticate the information. <br> <br/>
-System:  If the information is right, then show the successful payment and unlock the course for the student. But if not, remake the payment transaction.
+> Student: Choose for enrollment. <br> <br/> System:  Show all available courses. <br> <br/> Student: Select a course that you are interested in. <br> <br/> System:  Show detail of the course. <br> <br/> Student: Do the payment. <br> <br/> System:  Show the available way to pay for the course. <br> <br/> Student: Select a payment method. <br> <br/> System:  Make a payment transaction. <br> <br/> Student: Fill in some information for the payment and confirm the process. <br> <br/> System: authenticate the information. <br> <br/> System:  If the information is right, then show the successful payment and unlock the course for the student. But if not, remake the payment transaction.
 
 UC2: Courses
 Actor: Student

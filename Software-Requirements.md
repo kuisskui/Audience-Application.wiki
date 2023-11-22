@@ -65,7 +65,7 @@ Audience
 > Students: Select the post option. <br> <br/> System: Show the template to write. <br> <br/> Students: Click post. <br> <br/> System: Show the post in the blog.
 
 **UC7:** Chat <br>
-**Actor:** Persons <br>
+**Actor:** Person <br>
 **Basic Flow:**
 > Person: Select a person to chat with. <br> <br/> System: Show the chat box with the history of the chat. <br> <br/> Person: Typing the text <br> <br/> System: Show the text that person have typed <br> <br/> Person: Click send. <br> <br/> System: send the text to the chat box and show the text.
 

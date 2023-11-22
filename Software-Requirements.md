@@ -38,61 +38,34 @@ Audience
 **Basic Flow:**
 > Student: Choose for enrollment. <br> <br/> System:  Show all available courses. <br> <br/> Student: Select a course that you are interested in. <br> <br/> System:  Show detail of the course. <br> <br/> Student: Do the payment. <br> <br/> System:  Show the available way to pay for the course. <br> <br/> Student: Select a payment method. <br> <br/> System:  Make a payment transaction. <br> <br/> Student: Fill in some information for the payment and confirm the process. <br> <br/> System: authenticate the information. <br> <br/> System:  If the information is right, then show the successful payment and unlock the course for the student. But if not, remake the payment transaction.
 
-UC2: Courses
-Actor: Student
-Basic Flow:
-Student: Choose course list.
-System: Show all courses that the student has already applied to.
-Student:  Click to any course.
-System: Show all information about the course and the video for learning.
-Student: Choose some video. 
-System: Play the video.
+**UC2:** Courses <br>
+**Actor:** Student <br>
+**Basic Flow:**
+> Student: Choose course list. <br> <br/> System: Show all courses that the student has already applied to. <br> <br/> Student:  Click to any course. <br> <br/> System: Show all information about the course and the video for learning. <br> <br/> Student: Choose some video. 
+<br> <br/> System: Play the video.
 
-UC3: Syllabus
-Actor: Student
-Basic Flow:
-Student: Select a syllabus.
-System: Show all the syllabus that was created by someone.
-Student: Decide to follow the syllabus.
-System: Connect the student with the syllabus.
-Student: Open the details of my syllabus.
-System: Show the progress the student made in the syllabus, and show the courses which are the one of the syllabus to let students make the progress.
+**UC3:** Syllabus <br>
+**Actor:** Student <br>
+**Basic Flow:** <br>
+> Student: Select a syllabus. <br> <br/> System: Show all the syllabus that was created by someone. <br> <br/> Student: Decide to follow the syllabus. <br> <br/> System: Connect the student with the syllabus. <br> <br/> Student: Open the details of my syllabus. <br> <br/> System: Show the progress the student made in the syllabus, and show the courses which are the one of the syllabus to let students make the progress.
 
-UC4: Streaming
-Actor: Teacher
-Basic Flow:
-Teacher: Teacher chose to create a new video for the course.
-System: Show options which are upload or streaming.
-Teacher: Choose streaming options.
-System: The system lets the teacher set the setting for the streaming.
-Teacher: Teacher starts to live.
-System: enables the streaming and recording of the video, also anyone related to the course can watch this live.
-Teacher: end the live streaming.
-System: Set the video to the course.
+**UC4:** Streaming <br>
+**Actor:** Teacher <br>
+**Basic Flow:**
+> Teacher: Teacher chose to create a new video for the course. <br> <br/> System: Show options which are upload or streaming. <br> <br/> Teacher: Choose streaming options. <br> <br/> System: The system lets the teacher set the setting for the streaming. <br> <br/> Teacher: Teacher starts to live. <br> <br/> System: enables the streaming and recording of the video, also anyone related to the course can watch this live. <br> <br/> Teacher: end the live streaming. <br> <br/> System: Set the video to the course.
 
-UC5: Note
-Actor: Students
-Basic Flow:
-Students: When they are watching the video or live, pick the note feature.
-System: enable the note feature that lets students write anything on the transparent screen, and provide any tools.
-Students: They can save or select the old note to write, anything that the note can do.
-System: response to the action of the students.
+**UC5:** Note <br>
+**Actor:** Students <br>
+**Basic Flow:**
+> Students: When they are watching the video or live, pick the note feature. <br> <br/> System: enable the note feature that lets students write anything on the transparent screen, and provide any tools. <br> <br/> Students: They can save or select the old note to write, anything that the note can do. <br> <br/> System: response to the action of the students.
 
-UC6: Blog
-Actor: Students
-Basic Flow:
-Students: Select the post option.
-System: Show the template to write.
-Students: Click post.
-System: Show the post in the blog.
+**UC6:** Blog <br>
+**Actor:** Students <br>
+**Basic Flow:**
+> Students: Select the post option. <br> <br/> System: Show the template to write. <br> <br/> Students: Click post. <br> <br/> System: Show the post in the blog.
 
-UC7: Chat
-Actor: Persons
-Basic Flow:
-Person: Select a person to chat with.
-System: Show the chat box with the history of the chat.
-Person: Typing the text
-System: Show the text that person have typed
-Person: Click send.
-System: send the text to the chat box and show the text.
+**UC7:** Chat <br>
+**Actor:** Persons <br>
+**Basic Flow:**
+> Person: Select a person to chat with. <br> <br/> System: Show the chat box with the history of the chat. <br> <br/> Person: Typing the text <br> <br/> System: Show the text that person have typed <br> <br/> Person: Click send. <br> <br/> System: send the text to the chat box and show the text.
 

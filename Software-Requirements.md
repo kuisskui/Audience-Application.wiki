@@ -34,7 +34,7 @@ Audience
 # Use Case
 
 UC1: Enrollment <br>
-Actor: Student
+Actor: Student <br>
 Basic Flow:
 > Student: Choose for enrollment. <br> System: Show all available courses.
 

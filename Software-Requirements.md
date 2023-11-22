@@ -37,6 +37,7 @@ Audience
 **Actor:** Student <br>
 **Basic Flow:**
 > Student: Choose for enrollment. <br> System:  Show all available courses. <br>
+<br>
 Student: Select a course that you are interested in. <br> System:  Show detail of the course. <br>
 Student: Do the payment. <br> System:  Show the available way to pay for the course. <br>
 Student: Select a payment method. <br> System:  Make a payment transaction. <br>

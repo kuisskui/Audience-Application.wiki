@@ -11,8 +11,8 @@ Picture Here
 # Stakeholders
 Audience
 
-# User Stories
-| Title  | User Stories | Acceptance Criteria | Priority | Estimate |
+# User Story
+| Title  | User Story | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
 |**Recent Scoreboard Table**|**As** an audience, <br> **I want** a recent scoreboard table <br> **so that** I can see the total medal ranking.|**Given** that I am an audience member on the platform <br> **When** I access the scoreboard page, <br> **Then** I expect to see a recent scoreboard table that shows total medals.|1|4|
 |**Sport Detail**|**As** an audience, <br> **I want** to see the detail of each sport <br> **so that** I can follow the game.|**Given** that a registered audience is logged in <br> **When** I select the specific sport <br> **Then** I expect to see matches and standing.|2|6|
@@ -20,16 +20,17 @@ Audience
 |**Sign In System**|**As** an audience, <br> **I want** a recent match homepage feed containing a time table <br> **so that** I can see the total medal ranking.|**Given** a audience signed up <br> **When** the audience put in their username and password <br> **Then** the audience able to access pages in the website.|4|4|
 |**Favorite (Subscribed) Sports**|**As** an audience, <br> **I want** to make favorite sport <br> **so that** I can follow what is going on of this sport.|**Given** a registered audience is logged in <br> **When** subscribed their favorite sports <br> **Then** the site shows the information of their favorite sports or countries.|5|5|
 
-# Features
-| Number | Features | Detail | 
+# Feature
+| Number | Feature | Description | 
 | :----: | :------: | ------ | 
-|**1**|**Enrollment**|This feature is to let students enroll courses that they want. The students who have already enrolled, can access provided information for those courses.|
-|**2**|**Courses**|This feature is to let academies create and sell their courses.|
-|**3**|**Syllabus**|This feature is to let academies create the path of learning for students who are interested.|
-|**4**|**Streaming**|This feature is the way of online teaching and learning between students and teachers.|
-|**5**|**Note**|This feature is for people who want to take notes. This feature can be used while Streaming is on.|
-|**6**|**Blog**|This feature is for people who want to share or post their thoughts on social media. This feature also lets people comment in blogs.|
-|**7**|**Chat**|This feature is for people who want to talk to each other. They can send messages to anyone who they want to talk with.|
+|**1**|**Database**|Must create|
+|**2**|**Homepage**|The Database must finish first|
+|**3**|**Authentication**|The Database must finish first|
+|**4**|**Scoreboard**|The Database must finish first|
+|**5**|**Sportdetail**|The Database must finish first|
+|**6**|**Favorite**|The Homepage, Authentication and Sportdetail must finish first|
+|**7**|**Test**|The Homepage, Authentication, Sportdetail and Scoreboard must finish first|
+|**8**|**Deployment**|Test must finish|
 
 # Use Case
 

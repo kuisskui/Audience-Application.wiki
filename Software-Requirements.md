@@ -37,7 +37,8 @@ UC1: Enrollment
 Actor: Student
 Basic Flow:
 > Student: Choose for enrollment.
-> System: Show all available courses.
+  System: Show all available courses.
+
 Student: Select a course that you are interested in.
 System: Show detail of the course.
 Student: Do the payment.

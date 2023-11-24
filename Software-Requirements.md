@@ -10,7 +10,7 @@ This project is to build a web application which is an audience application for 
 
 ### After Logging In with Subscribing Transaction
 
-<img width="1440" alt="Screenshot 2566-11-24 at 11 42 00" src="https://github.com/kuisskui/Audience-Application/assets/92812914/64ababf0-c74c-48ad-96e0-10cd31cc7293">
+
 
 <br> </br>
 **Components:**

@@ -11,8 +11,11 @@ Picture Here
 # Use Case Diagram
 Picture Here
 
-# Stakeholders
-Audience
+# Stakeholder
+
+<font size='10'> **Audience** </font>
+
+Audience is a person who interacts with our application service, our group considered the audience as a participant with an interest in our product.
 
 # User Story
 | Title  | User Story | Acceptance Criteria | Priority | Estimate |

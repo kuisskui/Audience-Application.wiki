@@ -5,12 +5,12 @@ This project is to build a web application which is an audience application for 
 # Home Page Demo
 <img width="1440" alt="Screenshot 2566-11-24 at 11 25 36" src="https://github.com/kuisskui/Audience-Application/assets/92812914/48658658-16dd-4a99-885f-0ae04f82c514">
 
-<br> 
+<br> </br>
 **Components:**
 - Navigation Bar
 - Picture Capsule with a switch function
 - Functional Buttons
-</br>
+
 
 # Domain Model
 Picture Here

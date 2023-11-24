@@ -3,13 +3,22 @@
 This project is to build a web application which is an audience application for olympic games. This application is an Audience Application which is for inspecting and following olympic matches. It contains many features to help users customize for their experience.
 
 # Home Page Demo
+
+### Before Logging In
+
 <img width="1440" alt="Screenshot 2566-11-24 at 11 25 36" src="https://github.com/kuisskui/Audience-Application/assets/92812914/48658658-16dd-4a99-885f-0ae04f82c514">
+
+### After Logging In with Subscribing Transaction
+
+<img width="1440" alt="Screenshot 2566-11-24 at 11 42 00" src="https://github.com/kuisskui/Audience-Application/assets/92812914/64ababf0-c74c-48ad-96e0-10cd31cc7293">
 
 <br> </br>
 **Components:**
 - Navigation Bar
 - Picture Capsule with a switch function
 - Functional Buttons
+- Subscribed Sport(s) Schedule (Log in required) 
+- Legend (Log in required)
 
 # Use Case Diagram
 ![image](https://github.com/kuisskui/Audience-Application/assets/92812914/30d41f52-2a0f-4c11-8f08-e4b8666bbcc0)

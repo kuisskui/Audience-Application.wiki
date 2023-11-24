@@ -3,7 +3,7 @@
 This project is to build a web application which is an audience application for olympic games. This application is an Audience Application which is for inspecting and following olympic matches. It contains many features to help users customize for their experience.
 
 # Home Page Demo
-Picture Here
+<img width="1440" alt="Screenshot 2566-11-24 at 11 25 36" src="https://github.com/kuisskui/Audience-Application/assets/92812914/48658658-16dd-4a99-885f-0ae04f82c514">
 
 # Domain Model
 Picture Here

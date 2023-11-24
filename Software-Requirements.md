@@ -11,10 +11,6 @@ This project is to build a web application which is an audience application for 
 - Picture Capsule with a switch function
 - Functional Buttons
 
-
-# Domain Model
-Picture Here
-
 # Use Case Diagram
 ![image](https://github.com/kuisskui/Audience-Application/assets/92812914/30d41f52-2a0f-4c11-8f08-e4b8666bbcc0)
 
